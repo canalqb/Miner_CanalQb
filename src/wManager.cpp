@@ -32,7 +32,7 @@ extern monitor_data mMonitor;
 
 nvMemory nvMem;
 
-SDCard SDCrd;
+extern SDCard SDCrd;
 
 String readCustomAPName() {
     Serial.println("DEBUG: Attempting to read custom AP name from flash at 0x3F0000...");
